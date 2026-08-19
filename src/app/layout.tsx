@@ -30,8 +30,21 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://portfolio-jatin-two.vercel.app"),
   title: "Jatin Jadon | Resume",
   description: "Interactive Newspaper Resume of Jatin Jadon.",
+  openGraph: {
+    title: "Jatin Jadon | Resume",
+    description: "Interactive detective-themed resume of Jatin Jadon, a full-stack software engineer.",
+    type: "website",
+    images: ["/pp.jpg"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Jatin Jadon | Resume",
+    description: "Interactive detective-themed resume of Jatin Jadon, a full-stack software engineer.",
+    images: ["/pp.jpg"],
+  },
 };
 
 export default function RootLayout({
